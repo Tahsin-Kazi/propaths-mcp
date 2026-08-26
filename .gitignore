@@ -1,9 +1,8 @@
-dist/
-build/
-*.egg-info/
+.env
 __pycache__/
-.venv/
-venv/
 *.pyc
+*.DS_Store
+.DS_Store
 .pytest_cache/
-.uv/
+venv/
+dist/
