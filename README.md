@@ -2,7 +2,7 @@
 
 An [MCP](https://modelcontextprotocol.io) server that exposes the **ProPaths**
 verified protein-interactome as read-only tools for AI agents. It is a thin
-client over the public ProPaths API (`https://propaths.net`), so every tool
+client over the public ProPaths API (`https://www.propaths.net`), so every tool
 returns exactly the API's JSON. No account, no API key.
 
 ProPaths reads a protein's primary literature and returns a verified graph of
@@ -32,8 +32,8 @@ mechanistic interaction."* The agent will call `search_proteins` then
 Prefer the raw API? It is public and keyless:
 
 ```bash
-curl https://propaths.net/api/protein/ATXN3
-curl 'https://propaths.net/api/search?q=SCA3'
+curl https://www.propaths.net/api/protein/ATXN3
+curl 'https://www.propaths.net/api/search?q=SCA3'
 ```
 
 ## Tools
@@ -62,7 +62,7 @@ All tools are read-only and idempotent.
 
 | Env var | Default | Purpose |
 |---------|---------|---------|
-| `PROPATHS_API_URL` | `https://propaths.net` | API base URL. Point at `http://localhost:8000` to run against a local API. |
+| `PROPATHS_API_URL` | `https://www.propaths.net` | API base URL. Point at `http://localhost:8000` to run against a local API. |
 
 ## Run without uvx
 
@@ -85,4 +85,4 @@ uvx --from git+https://github.com/Tahsin-Kazi/propaths-mcp propaths-mcp
 - Errors are graceful: a missing protein returns `{"error": "...", "status": 404}`;
   an unreachable API raises with a hint.
 
-Docs: <https://propaths.net/quick-start> · License: MIT
+Docs: <https://www.propaths.net/quick-start> · License: MIT

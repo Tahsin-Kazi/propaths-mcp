@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "propaths-mcp"
-version = "0.1.0"
+version = "0.1.1"
 description = "MCP server for the ProPaths verified protein-interactome API."
 readme = "README.md"
 requires-python = ">=3.10"
@@ -22,8 +22,8 @@ dependencies = [
 ]
 
 [project.urls]
-Homepage = "https://propaths.net"
-Documentation = "https://propaths.net/documentation"
+Homepage = "https://www.propaths.net"
+Documentation = "https://www.propaths.net/documentation"
 Repository = "https://github.com/Tahsin-Kazi/propaths-mcp"
 
 [project.scripts]

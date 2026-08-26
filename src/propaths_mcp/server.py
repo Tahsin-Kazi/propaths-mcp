@@ -7,7 +7,7 @@ API's camelCase JSON body, so tool output cannot drift from the frozen API
 contract.
 
 Transport: stdio (the default). By default it targets the hosted API at
-``https://propaths.net``; override with the ``PROPATHS_API_URL`` env var to
+``https://www.propaths.net``; override with the ``PROPATHS_API_URL`` env var to
 point at a local server. The API's read endpoints are Postgres-only, so nothing
 here ever triggers the LLM pipeline.
 
@@ -40,7 +40,7 @@ def _ann(title: str) -> ToolAnnotations:
         open_world_hint=False,
     )
 
-DEFAULT_API_URL = "https://propaths.net"
+DEFAULT_API_URL = "https://www.propaths.net"
 _HTTP_TIMEOUT = 30.0
 
 
